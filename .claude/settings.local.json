@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun create:*)",
+      "Bash(curl -fsSL https://bun.sh/install)",
+      "Bash(bash)",
+      "Bash(export BUN_INSTALL=\"$HOME/.bun\")",
+      "Bash(export PATH=\"$BUN_INSTALL/bin:$PATH\")",
+      "Bash(bun --version)",
+      "Bash(npm create:)",
+      "Bash(npx create-vite@latest:*)",
+      "Bash(npm init:*)",
+      "Bash(npx -y create-vite@latest . --template react-ts)",
+      "Bash(npm install:*)",
+      "Bash(npm cache:*)"
+    ]
+  }
+}
