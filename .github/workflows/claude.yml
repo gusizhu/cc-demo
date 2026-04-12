@@ -1,11 +1,9 @@
 name: Claude Code
 on:
- issues:
-    types: [opened, edited]
   pull_request:
     types: [opened, synchronize]
   issue_comment:
-    types: [created]
+    types: [created, edited]
 
 permissions:
   contents: read
