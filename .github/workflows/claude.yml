@@ -1,5 +1,7 @@
 name: Claude Code
 on:
+ issues:
+    types: [opened, edited]
   pull_request:
     types: [opened, synchronize]
   issue_comment:
