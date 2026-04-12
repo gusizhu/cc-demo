@@ -12,7 +12,14 @@
       "Bash(npm init:*)",
       "Bash(npx -y create-vite@latest . --template react-ts)",
       "Bash(npm install:*)",
-      "Bash(npm cache:*)"
+      "Bash(npm cache:*)",
+      "mcp__figma-remote__get_metadata",
+      "mcp__figma-remote__get_design_context",
+      "Bash(npx tailwindcss:*)",
+      "Bash(npm run:*)",
+      "mcp__figma-remote__whoami",
+      "mcp__chrome-devtools__navigate_page",
+      "Bash(claude mcp:*)"
     ]
   }
 }
