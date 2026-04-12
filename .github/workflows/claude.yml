@@ -1,4 +1,4 @@
-name: Claude Code WKF
+name: Claude Code WKF-1
 on:
   issue_comment:
     types: [created, edited]
