@@ -33,4 +33,4 @@ jobs:
             分析这个PR的问题、评论和代码diff，**直接修复代码问题**，生成可运行的修改，提交commit到当前PR分支，不要只给建议
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          ANTHROPIC_BASE_URL: "https://www.duckcoding.ai"
+          ANTHROPIC_BASE_URL: "https://api.deepseek.com/anthropic"
