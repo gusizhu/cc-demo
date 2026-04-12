@@ -21,7 +21,9 @@
       "mcp__chrome-devtools__navigate_page",
       "Bash(claude mcp:*)",
       "Bash(git commit:*)",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(git pull:*)",
+      "Bash(git add:*)"
     ]
   }
 }
